@@ -1,0 +1,221 @@
+{
+  "title": "BMW E30 M3 | Made in PeachWeb 3D Website Builder",
+  "bodyHeight": 900,
+  "viewportSections": 1,
+  "images": [
+    {
+      "src": "https://files.staging.peachworlds.com/website/2599bc8c-1152-4190-9b78-eb5da31a7608/black-arrow.svg",
+      "alt": "",
+      "w": 15,
+      "h": 12,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/2bf0822e-51b2-4d35-99f0-7a6d27a80fdb/logo-bmw.svg",
+      "alt": "",
+      "w": 357,
+      "h": 357,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/2f8d8770-c726-467a-99c7-1c26b8c60e90/pw-badge-dark.svg",
+      "alt": "",
+      "w": 160,
+      "h": 36,
+      "cls": ""
+    },
+    {
+      "src": "https://files.peachworlds.com/website/f49e4e59-6b9b-4c3c-ba97-da1650dfabd4/white-hm.svg",
+      "alt": "",
+      "w": 53,
+      "h": 171,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/a3c4fae0-0194-4abb-91e7-2ee06f92db10/logo-bmw-m.svg",
+      "alt": "",
+      "w": 140,
+      "h": 51,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/37674427-203b-47f6-9da5-1305cc613c21/line-left.svg",
+      "alt": "",
+      "w": 281,
+      "h": 10,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/2d2be490-2a1f-480c-8973-5888706f45ec/rectangle-4.jpg",
+      "alt": "",
+      "w": 849,
+      "h": 481,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/4b63355b-8d6c-4de8-bdb2-48affbf3a944/image.jpg",
+      "alt": "",
+      "w": 658,
+      "h": 481,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/9640ae3a-d822-4a46-abb5-81a722caab01/bmw-lines-right.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/cedffd9b-d4f5-491f-99cf-101245bf12d7/white-arrow.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/9b4a2fe1-c715-4ba6-bf74-03935064845d/bmw-lines-left.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/90587810-a7a1-4c17-ac6d-fa3c20888908/quote.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/21ee6f7e-903e-4a7a-9b5f-11db17092424/logo4.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/69e7c42f-6965-46bf-a6d0-d3cdb8df865a/stars.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/9640ae3a-d822-4a46-abb5-81a722caab01/bmw-lines-right.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/2599bc8c-1152-4190-9b78-eb5da31a7608/black-arrow.svg",
+      "alt": "",
+      "w": 15,
+      "h": 12,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/2bf0822e-51b2-4d35-99f0-7a6d27a80fdb/logo-bmw.svg",
+      "alt": "",
+      "w": 357,
+      "h": 357,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/9b4a2fe1-c715-4ba6-bf74-03935064845d/bmw-lines-left.svg",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/2bf0822e-51b2-4d35-99f0-7a6d27a80fdb/logo-bmw.svg",
+      "alt": "",
+      "w": 357,
+      "h": 357,
+      "cls": ""
+    },
+    {
+      "src": "https://files.staging.peachworlds.com/website/2f8d8770-c726-467a-99c7-1c26b8c60e90/pw-badge-dark.svg",
+      "alt": "",
+      "w": 160,
+      "h": 36,
+      "cls": ""
+    }
+  ],
+  "videos": [
+    {
+      "src": "https://files.staging.peachworlds.com/website/884e73e5-9aaf-4507-832a-542d8b7cd4c4/bmw-e30-3.mp4",
+      "poster": "",
+      "autoplay": true,
+      "loop": true
+    }
+  ],
+  "canvases": 1,
+  "iframes": [],
+  "svgCount": 0,
+  "fonts": [
+    "\"Times New Roman\"",
+    "futura-bold-font",
+    "intertight-medium",
+    "futura-heavy-font",
+    "intertight-regular"
+  ],
+  "fontLinks": [
+    "https://bmw.peachworlds.com/website-base.css",
+    "https://bmw.peachworlds.com/styles.css",
+    "https://fonts.googleapis.com/css?family=Abhaya%20Libre:100,200,300,400,500,600,700,800,900&display=swap",
+    "https://fonts.googleapis.com/css?family=Inter:100,200,300,400,500,600,700,800,900&display=swap",
+    "https://bmw.peachworlds.com/scene-state/f8072798-a60c-4052-b0b6-9cf27657c81b.json",
+    "https://files.staging.peachworlds.com/website/31ebfbda-e23b-4b8d-b0c7-c37d026a06c4/studio-small-08-2k-1-.hdr",
+    "https://files.staging.peachworlds.com/website/fdb5ef2b-d84d-41b3-8fbb-cd00f2742517/converted-model-1738406100451.glb",
+    "https://files.staging.peachworlds.com/website/5b250cd1-615a-490b-b505-70469b9e71d1/shadow.png",
+    "https://bmw.peachworlds.com/ui-state.json",
+    "https://files.staging.peachworlds.com/website/5418aad3-7b58-40c1-ba7c-1e34a6a4db66/audio-on.svg",
+    "https://files.staging.peachworlds.com/website/fa9f6e47-b4da-4577-8cd9-af249c1adb03/audio-off.svg"
+  ],
+  "bgImages": [],
+  "smoothScroll": {
+    "lenis": false,
+    "locomotive": false,
+    "htmlScrollBehavior": "auto",
+    "bodyOverflow": "visible"
+  },
+  "scripts": [
+    "https://bmw.peachworlds.com/script.js"
+  ],
+  "bodyClasses": "",
+  "rootDivs": [
+    {
+      "tag": "DIV",
+      "id": "pwb-body-wrap",
+      "cls": ""
+    },
+    {
+      "tag": "DIV",
+      "id": "pwb-loading-wrap",
+      "cls": ""
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "cls": ""
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "cls": ""
+    },
+    {
+      "tag": "STYLE",
+      "id": "",
+      "cls": ""
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "cls": ""
+    }
+  ]
+}
